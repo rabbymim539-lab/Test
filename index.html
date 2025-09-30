@@ -1,0 +1,124 @@
+<!-- Supermasks NFT Section -->
+<section style="background:#f0faff;padding:30px 20px;font-family:Arial,sans-serif;">
+  <div style="max-width:1100px;margin:auto;">
+
+    <!-- Title -->
+    <h1 style="font-size:36px;font-weight:bold;text-align:center;margin-bottom:20px;">
+      Billions Supermasks NFT
+    </h1>
+
+    <!-- Logo with slow left-right animation -->
+    <div style="text-align:center;margin-bottom:20px;">
+      <img src="https://i.ibb.co/QFPkWC1S/your-logo.png" 
+           alt="Billions Supermasks Logo"
+           style="width:250px;animation:slowLR 6s ease-in-out infinite;">
+    </div>
+
+    <style>
+      @keyframes slowLR {
+        0%,100%{transform:translateX(0);}
+        50%{transform:translateX(20px);}
+      }
+    </style>
+
+    <!-- Description -->
+    <div style="font-size:18px;line-height:1.7;color:#333;text-align:center;margin-bottom:25px;">
+      Our 2nd official NFT collection is here: <strong>Billions Supermasks</strong>.
+      Each Supermask represents a unique human. In a world where bots, deepfakes,
+      and AI clones blur reality, your Supermask is your new identity superpower.
+      Side by side — the collection celebrates real people, verified identities,
+      and the collision of human creativity with AI.
+    </div>
+
+    <!-- Date & Countdown -->
+    <div style="text-align:center;margin-bottom:30px;">
+      <div style="font-size:18px;margin-bottom:8px;">📆 Save the date: <strong>Monday 6th October, 13:00 UTC</strong></div>
+      <div style="display:flex;justify-content:center;gap:10px;">
+        <div style="background:#fff;padding:12px;border-radius:8px;min-width:60px;">
+          <div style="font-size:20px;font-weight:bold;" id="sm-days">00</div>
+          <div style="font-size:12px;color:#555;">Days</div>
+        </div>
+        <div style="background:#fff;padding:12px;border-radius:8px;min-width:60px;">
+          <div style="font-size:20px;font-weight:bold;" id="sm-hours">00</div>
+          <div style="font-size:12px;color:#555;">Hours</div>
+        </div>
+        <div style="background:#fff;padding:12px;border-radius:8px;min-width:60px;">
+          <div style="font-size:20px;font-weight:bold;" id="sm-mins">00</div>
+          <div style="font-size:12px;color:#555;">Mins</div>
+        </div>
+        <div style="background:#fff;padding:12px;border-radius:8px;min-width:60px;">
+          <div style="font-size:20px;font-weight:bold;" id="sm-secs">00</div>
+          <div style="font-size:12px;color:#555;">Secs</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mint Snapshot -->
+    <div style="background:#fff;padding:20px;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,0.05);margin-bottom:30px;">
+      <h2 style="font-size:28px;margin-bottom:15px;text-align:center;">Mint Snapshot</h2>
+      <ul style="font-size:16px;line-height:1.6;color:#333;list-style:none;padding:0;">
+        <li><strong>Name:</strong> Billions Supermasks</li>
+        <li><strong>Description:</strong> Supermasks NFT collection designed by Billions Network</li>
+        <li><strong>Utility:</strong> Multiplier for Billions leaderboard on Kaito + Discord role + Future rewards</li>
+        <li><strong>Total Supply:</strong> 8888</li>
+        <li><strong>Mint Price:</strong> $75 (50$ with discount)</li>
+        <li><strong>Blockchain:</strong> Polygon</li>
+      </ul>
+    </div>
+
+    <!-- Phases -->
+    <div style="background:#fff;padding:20px;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,0.05);margin-bottom:30px;">
+      <h2 style="font-size:28px;margin-bottom:15px;text-align:center;">Phases</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;">
+        <div style="background:#f9fcff;padding:12px;border-radius:8px;border:1px solid #eee;width:200px;">
+          <strong>Phase 1 (Free mint / GTD)</strong><br>
+          Earned via activities in the community, Genesis burn, for creators, yappers, team allocation and cross-community collabs
+        </div>
+        <div style="background:#f9fcff;padding:12px;border-radius:8px;border:1px solid #eee;width:200px;">
+          <strong>Phase 2 (Discount / GTD)</strong><br>
+          Mint with discount guaranteed for community, Genesis holders, NFT collabs and creators
+        </div>
+        <div style="background:#f9fcff;padding:12px;border-radius:8px;border:1px solid #eee;width:200px;">
+          <strong>Phase 3 (Paid / GTD)</strong><br>
+          Mint at a fixed price, guaranteed for NFT collabs
+        </div>
+        <div style="background:#f9fcff;padding:12px;border-radius:8px;border:1px solid #eee;width:200px;">
+          <strong>Phase 4 (Paid / FCFS)</strong><br>
+          Mint at a fixed price, but spots are overallocated. First-come-first-serve (whoever is fastest gets it)
+        </div>
+        <div style="background:#f9fcff;padding:12px;border-radius:8px;border:1px solid #eee;width:200px;">
+          <strong>Phase 5 (Public)</strong><br>
+          First-come-first-serve, unfilled spots.
+        </div>
+      </div>
+    </div>
+
+    <!-- Final Call -->
+    <div style="font-size:18px;font-weight:bold;text-align:center;">
+      Mint your NFT and help writing the next chapter of a network built to scale communities to billions of humans.
+    </div>
+  </div>
+</section>
+
+<script>
+  // Countdown
+  const smDate = new Date("2025-10-06T13:00:00Z").getTime();
+  function updateCountdown(){
+    const now = Date.now();
+    let diff = smDate - now;
+    if(diff <= 0){
+      ['sm-days','sm-hours','sm-mins','sm-secs'].forEach(id=>document.getElementById(id).textContent='00');
+      return;
+    }
+    const d = Math.floor(diff/(1000*60*60*24)); diff -= d*(1000*60*60*24);
+    const h = Math.floor(diff/(1000*60*60)); diff -= h*(1000*60*60);
+    const m = Math.floor(diff/(1000*60)); diff -= m*(1000*60);
+    const s = Math.floor(diff/1000);
+    document.getElementById('sm-days').textContent = String(d).padStart(2,'0');
+    document.getElementById('sm-hours').textContent = String(h).padStart(2,'0');
+    document.getElementById('sm-mins').textContent = String(m).padStart(2,'0');
+    document.getElementById('sm-secs').textContent = String(s).padStart(2,'0');
+  }
+  setInterval(updateCountdown,1000);
+  updateCountdown();
+</script>
